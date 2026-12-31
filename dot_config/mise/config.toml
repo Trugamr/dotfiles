@@ -1,0 +1,10 @@
+# User-level defaults; a project's own version file takes precedence.
+# Machine-specific tools go in ~/.config/mise/conf.d/*.toml (not managed by chezmoi).
+
+[settings]
+# .nvmrc / .node-version are ignored unless enabled per tool
+idiomatic_version_file_enable_tools = ["node"]
+
+[tools]
+node = "lts" # npm comes bundled
+pnpm = "11.18.0"

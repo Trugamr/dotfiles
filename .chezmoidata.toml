@@ -1,4 +1,4 @@
-proto_version = "0.62.3"
+mise_version = "2026.12.21"
 starship_version = "v1.26.0"
 fzf_version = "0.74.4"
 zellij_version = "0.45.1"
