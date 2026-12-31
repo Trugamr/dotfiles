@@ -8,7 +8,6 @@ packages=(
   vim
   zsh
   rsync
-  xz-utils # Required by proto
 )
 
 sudo apt-get update

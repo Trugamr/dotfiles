@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Re-run when the config changes: {{ include "dot_config/mise/config.toml" | sha256sum }}
+
+# Run from $HOME so only the user-level config applies
+cd "$HOME"
+"$HOME/.local/bin/mise" install
+"$HOME/.local/bin/mise" reshim
